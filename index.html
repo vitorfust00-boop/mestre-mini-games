@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10121c">
+    <meta name="description" content="Mestre Mini Games - Sua biblioteca de jogos.">
+    <title>Mestre Mini Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🎮 MESTRE <span>MINI GAMES</span></div>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#jogos">Jogos</a>
+        <a href="#favoritos">Favoritos</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="inicio">
+        <p class="tag">SUA PLATAFORMA DE JOGOS</p>
+        <h1>Seu próximo jogo<br>começa aqui.</h1>
+        <p>Descubra novos mundos, aventuras e desafios.</p>
+        <a href="#jogos" class="btn">Explorar jogos</a>
+    </section>
+
+    <section class="library" id="jogos">
+        <h2>Biblioteca de jogos</h2>
+
+        <input
+            type="search"
+            id="search"
+            placeholder="Pesquisar jogos..."
+        >
+
+        <div class="categories">
+            <button class="active" data-category="Todos">Todos</button>
+            <button data-category="Terror">Terror</button>
+            <button data-category="Aventura">Aventura</button>
+            <button data-category="Corrida">Corrida</button>
+            <button data-category="Puzzle">Puzzle</button>
+        </div>
+
+        <div class="games" id="gameList"></div>
+    </section>
+
+    <section class="library" id="favoritos">
+        <h2>❤️ Meus favoritos</h2>
+        <div class="games" id="favoriteList"></div>
+    </section>
+</main>
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <button class="close" id="closeModal">✕</button>
+        <div id="modalInfo"></div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Mestre Mini Games</p>
+    <p>Feito para quem ama jogar.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
